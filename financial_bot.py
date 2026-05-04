@@ -9,7 +9,7 @@ def get_financial_insight(user_query):
     query = user_query.lower().strip()
 
     # CORE DATASET: Verified Financial Metrics
-    # These represent the results from your initial analysis
+    # These represent the results from my initial analysis
     intelligence_bank = {
         "total revenue": "$4.5M (Up 12% from previous quarter)",
         "net income": "$1.2M (Reflecting optimized profit margins)",
